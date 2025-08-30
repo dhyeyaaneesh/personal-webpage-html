@@ -1,0 +1,135 @@
+@font-face {
+    font-family: 'Dancing Script';
+    src: url('./font-hehe/DancingScript-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Dosis;
+    src: url('./font-hehe/Dosis-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Cinzel;
+    src: url('./font-hehe/Cinzel-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: Cookie;
+    src: url('./font-hehe/Cookie-Regular.ttf') format('truetype');
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header, footer {
+    background-image: url('https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yOTYtbmluZy0xMC1sLmpwZw.jpg');
+    background-blend-mode: lighten;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin: 0;
+    border: 0;
+    padding: 30px;
+    font-size: x-large;
+}
+
+#top {
+    font-style: italic;
+    font-family: 'Dancing Script', 'Trebuchet MS';
+    font-weight: 1000;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+#bottom {
+    font-style: italic;
+    font-family: 'Dancing Script', 'Trebuchet MS';
+    font-weight: 1500;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
+
+nav a {
+    font-family: 'Dosis', 'Lucida Sans Unicode';
+    color: rgb(203, 109, 55);
+    text-decoration: none; /*removes underline */
+}
+
+a#as:visited {
+    color: rgb(131, 55, 36);
+}
+
+a#as:hover {
+    color: rgb(228, 209, 186);
+}
+
+h2 {
+    color: rgb(154, 93, 43);
+}
+
+h2#titlee {
+    margin: 20px;
+    color: rgb(197, 104, 51);
+    font-family: 'Cinzel', 'sans-serif';
+    font-size: xx-large;
+}
+
+div#ugh, #ughparttwo {
+  display: flex;
+  align-items: center; 
+  gap: 110px; 
+  max-width: 1000px; 
+  margin: 0 auto; 
+}
+
+img#profilelol {
+    text-align: left;
+    width: 25%;
+    height: 25%;
+}
+
+img#projlol {
+    text-align: right;
+    width: 30%;
+    height: 30%;
+}
+
+#proj, #cont {
+    font-family: 'Cookie', 'sans-serif';
+    font-size: x-large;
+    color: rgb(212, 145, 90);
+    max-width: 500px; 
+    margin: 20px;
+}
+
+a#projj, a#contt {
+    font-family: 'Cookie', 'sans-serif';
+    font-size: x-large;
+    color: rgb(158, 98, 49);
+    text-decoration: none;
+}
+
+a#projj:hover {
+    color: rgb(244, 174, 112);
+}
+
+a#contt:hover {
+    color: rgb(244, 174, 112);
+}
+
+#intro {
+    font-family: 'Cookie', 'sans-serif';
+    font-size: x-large;
+    color: rgb(212, 145, 90);
+    max-width: 500px; 
+    margin: 20px;
+}
+
+hr#break {
+    font-weight: 500;
+    color: rgb(181, 105, 53);
+}
+
+body {
+    margin: 0;
+}
