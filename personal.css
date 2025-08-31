@@ -1,21 +1,21 @@
 @font-face {
     font-family: 'Dancing Script';
-    src: url('./font-hehe/DancingScript-VariableFont_wght.ttf') format('truetype');
+    src: url('./DancingScript-VariableFont_wght.ttf') format('truetype');
 }
 
 @font-face {
     font-family: Dosis;
-    src: url('./font-hehe/Dosis-VariableFont_wght.ttf') format('truetype');
+    src: url('./Dosis-VariableFont_wght.ttf') format('truetype');
 }
 
 @font-face {
     font-family: Cinzel;
-    src: url('./font-hehe/Cinzel-VariableFont_wght.ttf') format('truetype');
+    src: url('./Cinzel-VariableFont_wght.ttf') format('truetype');
 }
 
 @font-face {
     font-family: Cookie;
-    src: url('./font-hehe/Cookie-Regular.ttf') format('truetype');
+    src: url('./Cookie-Regular.ttf') format('truetype');
 }
 
 html {
